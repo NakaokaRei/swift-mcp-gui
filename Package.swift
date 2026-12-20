@@ -9,7 +9,7 @@ let package = Package(
         .macOS("27.0")
     ],
     dependencies: [
-        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", from: "0.12.0"),
+        .package(url: "https://github.com/modelcontextprotocol/swift-sdk.git", from: "1.0.0"),
         .package(url: "https://github.com/NakaokaRei/SwiftAutoGUI.git", from: "1.0.0")
     ],
     targets: [
